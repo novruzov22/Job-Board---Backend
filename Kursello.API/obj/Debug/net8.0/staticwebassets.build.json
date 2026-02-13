@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "4CayStFoOFT15QbriipXG4WEP4QFJKhmWyreKE8nM6g=",
+  "Source": "Kursello.API",
+  "BasePath": "_content/Kursello.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

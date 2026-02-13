@@ -1,0 +1,13 @@
+C:\Users\user\Downloads\Kursello\Kursello.Domain\bin\Debug\net8.0\Kursello.Domain.deps.json
+C:\Users\user\Downloads\Kursello\Kursello.Domain\bin\Debug\net8.0\Kursello.Domain.dll
+C:\Users\user\Downloads\Kursello\Kursello.Domain\bin\Debug\net8.0\Kursello.Domain.pdb
+C:\Users\user\Downloads\Kursello\Kursello.Domain\obj\Debug\net8.0\Kursello.Domain.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\Kursello\Kursello.Domain\obj\Debug\net8.0\Kursello.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Downloads\Kursello\Kursello.Domain\obj\Debug\net8.0\Kursello.Domain.AssemblyInfoInputs.cache
+C:\Users\user\Downloads\Kursello\Kursello.Domain\obj\Debug\net8.0\Kursello.Domain.AssemblyInfo.cs
+C:\Users\user\Downloads\Kursello\Kursello.Domain\obj\Debug\net8.0\Kursello.Domain.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\Kursello\Kursello.Domain\obj\Debug\net8.0\Kursello.Domain.sourcelink.json
+C:\Users\user\Downloads\Kursello\Kursello.Domain\obj\Debug\net8.0\Kursello.Domain.dll
+C:\Users\user\Downloads\Kursello\Kursello.Domain\obj\Debug\net8.0\refint\Kursello.Domain.dll
+C:\Users\user\Downloads\Kursello\Kursello.Domain\obj\Debug\net8.0\Kursello.Domain.pdb
+C:\Users\user\Downloads\Kursello\Kursello.Domain\obj\Debug\net8.0\ref\Kursello.Domain.dll
